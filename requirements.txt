@@ -6,3 +6,7 @@ pypdf
 python-dotenv
 sentence-transformers
 google-genai
+fastapi
+uvicorn
+python-multipart
+requests

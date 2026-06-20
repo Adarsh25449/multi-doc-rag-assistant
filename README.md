@@ -1,42 +1,35 @@
 # Multi-Document RAG Research Assistant
 
-An AI-powered research assistant that allows users to upload multiple PDF documents and ask questions using Retrieval-Augmented Generation (RAG).
+A production-style AI research assistant that allows users to upload PDF documents and ask questions using Retrieval-Augmented Generation (RAG).
 
 ## Features
 
-- Multi-PDF Upload
-- PDF Text Extraction
-- Text Chunking
-- Semantic Search
-- Embedding Generation
-- ChromaDB Vector Storage
-- Retrieval-Augmented Generation (RAG)
-- Source Citation Support
-- Gemini API Integration
-- Streamlit User Interface
+- PDF upload and indexing
+- PDF text extraction using PyPDF
+- Text chunking using LangChain
+- Embedding generation using Sentence Transformers
+- Vector storage and semantic search using ChromaDB
+- FastAPI backend with `/upload` and `/ask` APIs
+- Streamlit frontend
+- Gemini API integration for answer generation
+- Source citation with filename and page number
+- Dockerized frontend and backend using Docker Compose
 
 ## Tech Stack
 
-- Python
-- Streamlit
-- LangChain
-- ChromaDB
-- Sentence Transformers
-- PyPDF
-- Google Gemini API
+Python, FastAPI, Streamlit, LangChain, ChromaDB, Sentence Transformers, PyPDF, Gemini API, Docker
 
-## Project Workflow
+## Project Structure
 
-1. Upload PDF Documents
-2. Extract Text from PDFs
-3. Split Text into Chunks
-4. Generate Embeddings
-5. Store Embeddings in ChromaDB
-6. Retrieve Relevant Chunks
-7. Generate AI-Powered Answers
-8. Display Sources and Citations
+```text
+backend/
+  main.py
+  rag_pipeline.py
 
-## Installation
+frontend/
+  app.py
 
-```bash
-pip install -r requirements.txt
+Dockerfile
+docker-compose.yml
+requirements.txt
+.env.example
